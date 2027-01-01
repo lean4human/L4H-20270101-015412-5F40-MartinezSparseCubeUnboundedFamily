@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ac7b30c40718c8808d8871ec8d3582a68821b1c77eb21c68319800f42e35963b",
-      "source": {
-        "revision": "7a0394b762d964f3f5924a5569c0e6940336ce7d",
-        "path": "README.md",
-        "sha256": "07057719459f67c3b07ec78c900e6c4549cded16bcf1120dd47e5cf8696eb46b",
-        "authors": [
-          "Gonzalo Martínez"
-        ],
-        "locator": "Gonzalo Martínez, OEIS A385175, revision twenty two, lines five and six, construction for every nonnegative exponent and its unbounded range.",
-        "prior_credit": "Gonzalo Martínez records the construction. Exponent zero gives eight. For positive exponents the four base-ten place values are distinct and the coefficients are one and three."
-      },
       "reading": {
         "en": {
           "statement": "Select a cube $c=x^3$ of a positive integer $x$ if its usual decimal expansion contains at most three distinct digits and its last digit is nonzero. Zeros elsewhere are allowed.\n\nFor every integer $m\\ge0$ the cube $(10^m+1)^3$ is selected. These cubes are unbounded. For each integer $B\\ge0$ there exists an integer $m\\ge0$ with $(10^m+1)^3>B$.",
@@ -35,7 +23,43 @@
           "title": "一族无界的少数位立方数",
           "value": "独立核验原文给出的无穷构造，保留所有非负指数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The root must be positive. The construction includes exponent zero. The two finite ranges include their respective upper endpoints.",
+        "correspondence": {
+          "conclusion": "Verify the displayed infinite construction independent of the conjecture about zero-free cubes.",
+          "correspondence": "Verify the displayed infinite construction independent of the conjecture about zero-free cubes.",
+          "definitions": "The digit list is converted to a finite set. Remainder modulo ten tests the last digit.",
+          "hypotheses": "Take positive roots and keep at most three distinct decimal digits. The maximum question additionally excludes zero throughout.",
+          "reviewer": "site-review-L0NB6_YYFRJmmeoF3ltZt53g1zhGfo1QyTWhZBna0eA",
+          "scope": "Only the exact ranges and conditions visibly stated in the closed Lean proposition are included.",
+          "source_statement": "Verify the displayed infinite construction independent of the conjecture about zero-free cubes."
+        },
+        "dependencies": "Ordinary decimal digits, central selection by a digit count and monotonicity of cubing give the comparison.",
+        "domains": "The roots, exponents, values and bounds are natural numbers.",
+        "evidence": {
+          "audit_sha256": "d779c2d3b56fcaeeec15a0d63559e868b22853ecc5aa9eb5b209c38fbb051555",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4c7a0fdc13b87a9ade775b372fa9df5910b52d3e31d6a86535d2e0ad1e52dee8"
+        },
+        "nonvacuity": "The displayed cube qualifies, as do the one-digit cubes and the explicit family.",
+        "preparer": "site-publication-7a0394b762d964f3f5924a5569c0e6940336ce7d",
+        "reviewer": "site-review-L0NB6_YYFRJmmeoF3ltZt53g1zhGfo1QyTWhZBna0eA",
+        "source_sha256": "07057719459f67c3b07ec78c900e6c4549cded16bcf1120dd47e5cf8696eb46b",
+        "target_digest": "ac7b30c40718c8808d8871ec8d3582a68821b1c77eb21c68319800f42e35963b"
+      },
+      "source": {
+        "authors": [
+          "Gonzalo Martínez"
+        ],
+        "locator": "Gonzalo Martínez, OEIS A385175, revision twenty two, lines five and six, construction for every nonnegative exponent and its unbounded range.",
+        "path": "README.md",
+        "prior_credit": "Gonzalo Martínez records the construction. Exponent zero gives eight. For positive exponents the four base-ten place values are distinct and the coefficients are one and three.",
+        "revision": "7a0394b762d964f3f5924a5569c0e6940336ce7d",
+        "sha256": "07057719459f67c3b07ec78c900e6c4549cded16bcf1120dd47e5cf8696eb46b"
+      },
+      "state": "ready",
+      "target_digest": "ac7b30c40718c8808d8871ec8d3582a68821b1c77eb21c68319800f42e35963b"
     }
   }
 }
