@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-015412-5F40-MartinezSparseCubeUnboundedFamily",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ac7b30c40718c8808d8871ec8d3582a68821b1c77eb21c68319800f42e35963b",
+      "source": {
+        "revision": "7a0394b762d964f3f5924a5569c0e6940336ce7d",
+        "path": "README.md",
+        "sha256": "07057719459f67c3b07ec78c900e6c4549cded16bcf1120dd47e5cf8696eb46b",
+        "authors": [
+          "Gonzalo Martínez"
+        ],
+        "locator": "Gonzalo Martínez, OEIS A385175, revision twenty two, lines five and six, construction for every nonnegative exponent and its unbounded range.",
+        "prior_credit": "Gonzalo Martínez records the construction. Exponent zero gives eight. For positive exponents the four base-ten place values are distinct and the coefficients are one and three."
+      },
+      "reading": {
+        "en": {
+          "statement": "Select a cube $c=x^3$ of a positive integer $x$ if its usual decimal expansion contains at most three distinct digits and its last digit is nonzero. Zeros elsewhere are allowed.\n\nFor every integer $m\\ge0$ the cube $(10^m+1)^3$ is selected. These cubes are unbounded. For each integer $B\\ge0$ there exists an integer $m\\ge0$ with $(10^m+1)^3>B$.",
+          "title": "An unbounded family of sparse decimal cubes",
+          "value": "Verify the displayed infinite construction independent of the conjecture about zero-free cubes."
+        },
+        "zh": {
+          "statement": "设 $x$ 为正整数。若立方数 $c=x^3$ 的通常十进制表示至多用到三种不同的数字，且末位非零，就选取 $c$。其他位置允许出现零。\n\n对每一个整数 $m\\ge0$，立方数 $(10^m+1)^3$ 都入选。这些立方数没有上界。对每一个整数 $B\\ge0$，都存在整数 $m\\ge0$ 使 $(10^m+1)^3>B$。",
+          "title": "一族无界的少数位立方数",
+          "value": "独立核验原文给出的无穷构造，保留所有非负指数。"
+        }
+      }
+    }
+  }
 }
