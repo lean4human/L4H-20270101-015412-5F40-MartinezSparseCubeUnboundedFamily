@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At exponent zero the cube is eight. At exponent one the cube is 1331. Both pass the digit test.",
+      "clause": "family",
+      "conclusion": "Each cube satisfies selection, and for every natural bound some member exceeds that bound.",
+      "definitions": "The family cubes the root obtained by adding one to a power of ten.",
+      "dependencies": "The binomial formula, absence of digit carries and strict growth of natural powers of ten justify the correspondence.",
+      "hypotheses": "At positive exponents the four occupied decimal positions are distinct and their coefficients are less than ten.",
+      "nonvacuity": "The explicit cube eight gives a valid member and growth of powers of ten makes the family unbounded.",
+      "quantifiers": "The first conjunction quantifies over all natural exponents and the next over all natural comparison bounds.",
+      "scope_and_credit": "The construction and its use for infinitude are in Martínez’s sixth line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Cube eight qualifies. Cube one thousand fails because it ends in zero. Internal zeroes can remain.",
+      "clause": "selection",
+      "conclusion": "The definition accepts a cube exactly under the digit-count and units-position conditions on line five.",
+      "definitions": "The digit set is obtained from the base-ten representation of the cube and removes repeated digits.",
+      "dependencies": "Mathlib natural digits, finite-set cardinality and natural remainder encode the stated decimal tests.",
+      "hypotheses": "Positive roots, a nonzero cube residue modulo ten and no more than three distinct digits are required.",
+      "nonvacuity": "The root one gives cube one and satisfies all three independent conditions directly.",
+      "quantifiers": "Selection is a predicate of a nonnegative Lean natural that is further required to be positive.",
+      "scope_and_credit": "The predicate uses the membership definition in Martínez’s fixed OEIS entry without adding a digit restriction.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4c7a0fdc13b87a9ade775b372fa9df5910b52d3e31d6a86535d2e0ad1e52dee8",
+  "repository": "lean4human/L4H-20270101-015412-5F40-MartinezSparseCubeUnboundedFamily",
+  "reviewer_operation": "site-review-L0NB6_YYFRJmmeoF3ltZt53g1zhGfo1QyTWhZBna0eA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers both membership for every exponent and unboundedness of the same family. It uses the zero exponent separately and checks the positive-exponent expansion for distinct decimal positions without carries.",
+  "source_digest": "07057719459f67c3b07ec78c900e6c4549cded16bcf1120dd47e5cf8696eb46b",
+  "target_id": "proposition"
+}
